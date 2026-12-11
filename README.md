@@ -1,16 +1,15 @@
-## Hi there 👋
+# JuHwan Park (박주환)
 
-<!--
-**hwanyeeeee/hwanyeeeee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Mobile Digital Forensics · Artifact Analysis · Reverse Engineering**
 
-Here are some ideas to get you started:
+I research mobile digital forensics across iOS and Android at [DF&V Lab](https://www.dfv-lab.com/), Korea Maritime & Ocean University. My work focuses on how mobile apps and operating systems store data, and what those artifacts can reveal in forensic investigations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Selected research
+
+- **When iOS Local Backups Rewrite SQLite Databases:** Host-Side Acquisition of Unmodified Database and WAL Files
+- **Searching for People After Photo Deletion:** Reverse Engineering Faceprints in iOS Photos
+
+Both papers were accepted for DFRWS EU 2027 and are to appear in *Forensic Science International: Digital Investigation*.
+
+[Lab homepage](https://www.dfv-lab.com/) · [Researcher profile and full publication list](https://www.dfv-lab.com/member-park-juhwan.html)
+
